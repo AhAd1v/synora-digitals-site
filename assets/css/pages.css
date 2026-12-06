@@ -296,9 +296,9 @@
 .rel a {
   background: var(--header-bg); color: var(--primary); border-radius: var(--r-pill); text-decoration: none;
   font-size: var(--fs-note); padding: max(9px, calc(.9 * var(--u))) max(16px, calc(1.6 * var(--u)));
-  transition: background .2s, color .2s;
+  transition: background .2s, color .2s, transform .25s cubic-bezier(.2,.7,.2,1);
 }
-.rel a:hover, .rel a:focus-visible { background: var(--phrase); color: #eeeef0; }
+.rel a:hover, .rel a:focus-visible { background: var(--phrase); color: #eeeef0; transform: translateY(-2px); }
 
 /* ── PHONE ── */
 @media (orientation: portrait), (max-width: 700px) {

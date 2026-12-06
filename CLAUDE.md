@@ -14,6 +14,7 @@ shared.css      ← tokens, nav, footer, page-card, zig-zag separator (+ the old
 assets/css/pages.css        ← the inner pages' system: .v-hero, .v-sec, .svc-list, .mon, .seg, .v-cta, .v-steps, .facts, .prin, .team/.sign, .never, .tabs, the stepped form (.qf, .st, .chip-q, .rev)
 assets/js/shared.js         ← toggleDark() / openMenu() / closeMenu() / maskClick(), used by every page
 assets/js/pages.js          ← inner pages: service-row accordion, the .seg knob switch (Monday toggle, policy tabs)
+assets/js/motion.js         ← light motion, every page but consult/coreadmin: scroll reveal (.rv/.in, only for blocks below the fold at load, siblings staggered 70ms) + the homepage FAQ's smooth open/close (one open at a time). Off under prefers-reduced-motion.
 assets/js/consult-steps.js  ← consult only: the stepped form (see Content Pages)
 assets/fonts/   ← Quera.otf, Arha Regular.otf
 assets/img/     ← logo/icon SVGs (PNG copies of the logo also exist in assets/img/ but aren't referenced — leftover exports)

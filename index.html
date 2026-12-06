@@ -421,7 +421,9 @@
 }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; color: var(--phrase); font-size: 1.3em; line-height: 1; transition: transform .25s; flex-shrink: 0; }
-.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details[open]:not(.closing) summary::after { transform: rotate(45deg); }
+.faq summary { transition: color .2s; }
+.faq summary:hover { color: var(--phrase); }
 .faq summary:focus-visible { outline: 2px solid var(--phrase); outline-offset: 2px; }
 .faq p { padding: 0 0 max(15px, calc(1.8 * var(--u))); font-size: var(--fs-body); color: var(--muted); line-height: 1.6; }
 .faq a { color: var(--phrase); text-decoration: none; }
@@ -613,6 +615,7 @@
 </footer>
 
 <script src="assets/js/shared.js"></script>
+<script src="assets/js/motion.js" defer></script>
 <script>
 // ── DUST ANIMATION ──
 // Reveals/hides one visual line at a time — a line only starts animating

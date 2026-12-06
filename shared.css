@@ -811,3 +811,11 @@ footer {
   .dark-btn::after, .ham-btn::after, .mmclose::after, .pill-btn::after { content: ""; position: absolute; inset: -8px }
   .nav-pill::after { content: ""; position: absolute; inset: -4px }
 }
+
+/* ── MOTION (assets/js/motion.js): scroll reveal + FAQ. Only runs with JS and full motion. ── */
+.rv { opacity: 0; transform: translateY(14px); }
+.rv.in {
+  opacity: 1; transform: none;
+  transition: opacity .6s cubic-bezier(.2,.7,.2,1) var(--rv-d, 0ms), transform .6s cubic-bezier(.2,.7,.2,1) var(--rv-d, 0ms);
+}
+@media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; } }
