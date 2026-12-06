@@ -5,4 +5,9 @@
   <url><loc>https://synoradigitals.com/services</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://synoradigitals.com/about</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://synoradigitals.com/policies</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://synoradigitals.com/ai-workflow-automation</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://synoradigitals.com/ai-receptionist</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://synoradigitals.com/missed-call-text-back</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://synoradigitals.com/ai-crm-automation</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://synoradigitals.com/appointment-reminders</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

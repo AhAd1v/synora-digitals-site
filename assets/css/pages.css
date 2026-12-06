@@ -291,6 +291,15 @@
 }
 .or-mail { margin-top: max(14px, calc(1.6 * var(--u))); text-align: center; font-size: var(--fs-note); color: var(--muted); }
 
+/* ── RELATED LINKS: pills to the solution pages (services + solution pages) ── */
+.rel { display: flex; flex-wrap: wrap; justify-content: center; gap: max(8px, calc(.8 * var(--u))); }
+.rel a {
+  background: var(--header-bg); color: var(--primary); border-radius: var(--r-pill); text-decoration: none;
+  font-size: var(--fs-note); padding: max(9px, calc(.9 * var(--u))) max(16px, calc(1.6 * var(--u)));
+  transition: background .2s, color .2s;
+}
+.rel a:hover, .rel a:focus-visible { background: var(--phrase); color: #eeeef0; }
+
 /* ── PHONE ── */
 @media (orientation: portrait), (max-width: 700px) {
   .v-sec { padding: var(--gap) max(16px, calc(4.4 * var(--u))); }
