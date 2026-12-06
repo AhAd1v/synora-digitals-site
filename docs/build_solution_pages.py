@@ -53,7 +53,7 @@ PAGES = [
     desc="Done-for-you AI workflow automation. We connect your email, CRM, calendar and invoicing so routine work runs on its own. Book a free consultation.",
     service="AI workflow automation",
     h1=("AI workflow automation,", "built and run for you."),
-    lead="We map the repetitive work in your week, then build automations that do it, across the email, CRM, calendar and invoicing tools you already use.",
+    lead="We map the repetitive work in your week, then build automations that do it, connected to your email, CRM, calendar and invoicing wherever they allow it.",
     what_h="What it takes off your plate",
     what=[
       ("Lead intake", "Form fills, emails and calls land in your CRM with the right owner, tags and next step. No copy and paste."),
@@ -65,7 +65,7 @@ PAGES = [
     who=["Service businesses", "Agencies", "Consultants", "Clinics and studios", "Real estate teams", "Online stores"],
     faq=[
       ("What is AI workflow automation?", "Software that moves work between your tools and makes simple decisions along the way, so a task that took a person ten clicks happens on its own. The AI reads, sorts and drafts; the automation moves, updates and files."),
-      ("Do I have to replace my software?", "No. We build on the tools you already pay for. If something is missing, we recommend the simplest option and explain the cost before anything is bought."),
+      ("Do I have to replace my software?", "Not unless it's necessary. We build on the tools you already use wherever they allow it. Some don't give automation the access it needs; if yours is one of them, we explain why and what the options cost before anything changes."),
       ("How long does setup take?", "We start with one small, high-value workflow, so something useful is running within weeks, not months. More workflows follow once the first one has proven itself."),
       ("Do I need technical skills?", "No. We build, test and document everything, and you approve each step in plain language. Day to day, it just runs."),
       ("What if something breaks?", "Defects in what we built are fixed at no charge, and we monitor and maintain what we build, so you reach a person who knows your setup."),
@@ -125,7 +125,7 @@ PAGES = [
   dict(
     slug="ai-crm-automation",
     title="AI CRM Automation: No More Double Entry | Synora Digitals",
-    desc="CRM automation that keeps your pipeline up to date on its own: new leads, follow-ups, deal stages and reports, connected to the tools you already use.",
+    desc="CRM automation that keeps your pipeline up to date on its own: new leads, follow-ups, deal stages and reports, connected to your other tools.",
     service="AI CRM automation",
     h1=("A CRM that updates itself.", "Finally."),
     lead="We connect your CRM to your forms, inbox, calendar and invoicing, so records stay complete without anyone typing the same thing twice.",
@@ -150,10 +150,10 @@ PAGES = [
   dict(
     slug="appointment-reminders",
     title="Automated Appointment Reminders | Synora Digitals",
-    desc="Automated appointment reminders by text and email: confirmations, reminders and easy rescheduling that cut no-shows, connected to the calendar you already use.",
+    desc="Automated appointment reminders by text and email: confirmations, reminders and easy rescheduling that cut no-shows, connected to your calendar.",
     service="Automated appointment reminders",
     h1=("Fewer no-shows.", "No reminder calls."),
-    lead="Confirmations, reminders and rescheduling by text and email, sent automatically from the calendar or booking system you already use.",
+    lead="Confirmations, reminders and rescheduling by text and email, sent automatically from your calendar or booking system.",
     what_h="What your clients receive",
     what=[
       ("An instant confirmation", "The moment a booking is made, the client gets the details."),
