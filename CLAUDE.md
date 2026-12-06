@@ -37,7 +37,8 @@ Each page keeps a small page-specific `<style>` block in its own `<head>` (e.g. 
 | `--accent` | alias → `--phrase` | Button gradients, accents |
 | `--accent-2` | `#9090ff` | Secondary accent |
 | `--accent-3` | `#b8b8ff` | Tertiary accent |
-| `--muted` | `#7171a7` | Subtext, descriptions (dark: `#d9d9d9`) |
+| `--muted` | `#5a5a91` | Subtext, descriptions (dark: `#d9d9d9`). Was `#7171a7`; darkened 7 Dec 2026 to pass 4.5:1 contrast on `--header-bg` |
+| `--link` | `#5252ff` | Small purple text (links, `.st-kick`, `.qf-count`, email accents); dark `#8080ff`. `--phrase` stays for headings, icons and fills |
 | `--faint` | `#c0c0d8` | Footer copy, very low emphasis |
 | `--pill` | `#eeeef0` | Nav pill background (matches main-bg) |
 | `--card-shadow` | see below | Page card box-shadow (flips in dark mode) |
@@ -182,7 +183,7 @@ Five keyword pages on the inner-page template, one per US search phrase family f
 
 **Generated, not hand-edited:** `python3 docs/build_solution_pages.py .` (run from the site folder) rebuilds all five from `about.html` (head, sprite, footer) + `index.html` (nav, menu). If you change their copy by hand, keep the same structure. Copy rules are the site's: no location, US English, no claims we can't back (no stats, no named laws, no tool partnerships); the consultation is free.
 
-Also on 7 Dec 2026: every page is `lang="en-US"`; homepage title "AI Automation for Small Businesses | Synora Digitals" and a `details` FAQ (`#faq`, between services and CTA, styles in index's own `<style>`); services title "AI Workflow Automation Services | Synora Digitals" plus "Popular automations" and a `.qa` FAQ before the CTA; FAQPage JSON-LD on both; the homepage Organization JSON-LD no longer lists PK/IE postal addresses (no-location rule). Google tag `GTM-M56BDC69` (carries GA4 `G-W195GDBWR3`) is first in every public page's `<head>`; not on coreadmin.
+Also on 7 Dec 2026: the consultation form fires GA4 `generate_lead` (`form_name: consultation`) in `openSuccess()` (only on a successful send; no form contents); the page card carries `role="main"`; nav icons have `width/height=28` (the logo deliberately has none: the mobile mini-logo swap via `content:url()` would be squashed to the long logo's ratio). Every page is `lang="en-US"`; homepage title "AI Automation for Small Businesses | Synora Digitals" and a `details` FAQ (`#faq`, between services and CTA, styles in index's own `<style>`); services title "AI Workflow Automation Services | Synora Digitals" plus "Popular automations" and a `.qa` FAQ before the CTA; FAQPage JSON-LD on both; the homepage Organization JSON-LD no longer lists PK/IE postal addresses (no-location rule). Google tag `GTM-M56BDC69` (carries GA4 `G-W195GDBWR3`) is first in every public page's `<head>`; not on coreadmin.
 
 ## Content Pages
 

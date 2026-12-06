@@ -22,7 +22,7 @@ NAV_A = about.index("<nav>"); NAV_A_END = about.index("</nav>") + len("</nav>")
 MM_A = about.index('<div class="mmask"'); MM_A_END = about.index("<svg", MM_A)
 NAV_I = index.index("<nav>"); NAV_I_END = index.index("</nav>") + len("</nav>")
 MM_I = index.index('<div class="mmask"'); MM_I_END = index.index("<svg", MM_I)
-CARD = about.index('<div class="page-card">')
+CARD = about.index('<div class="page-card" role="main">')
 FOOT = about.index("<!-- FOOTER -->")
 
 e = lambda s: html.escape(s, quote=True)
@@ -221,7 +221,7 @@ def body(p):
     who = "\n".join(f"        <span>{e(w)}</span>" for w in p["who"])
     faq = "\n".join(f"        <li><b>{rich(q)}</b><span>{rich(a)}</span></li>" for q, a in p["faq"])
     rel = "\n".join(f'        <a href="/{s}">{e(n)}</a>' for s, n in NAMES.items() if s != p["slug"])
-    return f"""<div class="page-card">
+    return f"""<div class="page-card" role="main">
   <header class="v-hero">
     <h1>{rich(p['h1'][0])}<br><span class="ac">{rich(p['h1'][1])}</span></h1>
     <p>{rich(p['lead'])}</p>

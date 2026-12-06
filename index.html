@@ -423,10 +423,10 @@
 .faq summary::after { content: "+"; color: var(--phrase); font-size: 1.3em; line-height: 1; transition: transform .25s; flex-shrink: 0; }
 .faq details[open]:not(.closing) summary::after { transform: rotate(45deg); }
 .faq summary { transition: color .2s; }
-.faq summary:hover { color: var(--phrase); }
+.faq summary:hover { color: var(--link); }
 .faq summary:focus-visible { outline: 2px solid var(--phrase); outline-offset: 2px; }
 .faq p { padding: 0 0 max(15px, calc(1.8 * var(--u))); font-size: var(--fs-body); color: var(--muted); line-height: 1.6; }
-.faq a { color: var(--phrase); text-decoration: none; }
+.faq a { color: var(--link); text-decoration: none; }
 .faq a:hover { text-decoration: underline; }
 @media (orientation: portrait), (max-width: 700px) { .faq-sec { padding: var(--gap) max(16px, calc(4.4 * var(--u))); } }
 </style>
@@ -444,7 +444,7 @@
   </div>
 
   <button class="ham-btn" onclick="openMenu()" aria-label="Menu">
-    <img class="ham-icon" src="assets/img/menu-icon-light.svg" alt="">
+    <img class="ham-icon" src="assets/img/menu-icon-light.svg" alt="" width="28" height="28">
   </button>
 
   <a href="/" class="logo">
@@ -454,14 +454,14 @@
   <div class="nav-right">
     <a href="/policies" class="nav-pill">Policies</a>
     <a href="/about"     class="nav-pill">About</a>
-    <button class="dark-btn" id="darkBtn" onclick="toggleDark()" aria-label="Toggle dark mode"><img class="theme-icon" src="assets/img/moon-icon.svg" alt=""></button>
+    <button class="dark-btn" id="darkBtn" onclick="toggleDark()" aria-label="Toggle dark mode"><img class="theme-icon" src="assets/img/moon-icon.svg" alt="" width="28" height="28"></button>
   </div>
 </nav>
 
 <!-- ═══ MOBILE MENU ═══ -->
 <div class="mmask" id="mmask" onclick="maskClick(event)">
   <div class="mmcard">
-    <button class="mmclose" onclick="closeMenu()" aria-label="Close menu"><img class="cross-icon" src="assets/img/menu-cross-light.svg" alt=""></button>
+    <button class="mmclose" onclick="closeMenu()" aria-label="Close menu"><img class="cross-icon" src="assets/img/menu-cross-light.svg" alt="" width="28" height="28"></button>
     <nav class="mmlinks">
       <a href="/services"   onclick="closeMenu()">Services</a>
       <a href="/consult"    onclick="closeMenu()">Consult</a>
@@ -501,7 +501,7 @@
 </svg>
 
 <!-- ═══ PAGE CARD ═══ -->
-<div class="page-card">
+<div class="page-card" role="main">
 
   <!-- HERO -->
   <div class="hero-inner">

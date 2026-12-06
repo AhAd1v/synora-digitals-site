@@ -25,7 +25,8 @@
   --accent:    var(--phrase);
   --accent-2:  #9090ff;
   --accent-3:  #b8b8ff;
-  --muted:     #7171a7;
+  --muted:     #5a5a91;   /* was #7171a7; darkened for 4.5:1 contrast on --header-bg */
+  --link:      #5252ff;   /* small purple text: --phrase darkened to pass 4.5:1 contrast */
   --faint:     #c0c0d8;
   --pill:      #eeeef0;
   --card-shadow: 0 -7px 8px rgba(255,255,255,.30), 0 7px 8px rgba(255,255,255,.30);
@@ -115,6 +116,7 @@
   --accent-2:  #9090ff;
   --accent-3:  #b8b8ff;
   --muted:     #d9d9d9;
+  --link:      #8080ff;
   --faint:     #303060;
   --pill:      #0c0c1e;
   --card-shadow: 0 -7px 8px rgba(0,0,0,.30), 0 7px 8px rgba(0,0,0,.30);
@@ -558,7 +560,7 @@ nav {
 .icap svg { transition: transform .3s }
 .icard:hover .icap svg, .icard:active .icap svg { transform: scale(1.08) }
 .alink {
-  color: var(--phrase); text-decoration: none;
+  color: var(--link); text-decoration: none;
   background: linear-gradient(var(--phrase), var(--phrase)) 0 100% / 0% 1.5px no-repeat;
   transition: background-size .3s;
 }
@@ -568,7 +570,7 @@ nav {
    accent-breathe pulse — the surrounding sentence stays Arha/muted */
 .email-accent {
   font-family: 'Quera', sans-serif;
-  color: var(--phrase); text-decoration: none;
+  color: var(--link); text-decoration: none;
   animation: accent-breathe 3.6s ease-in-out infinite;
   background: linear-gradient(var(--phrase), var(--phrase)) 0 100% / 0% 1.5px no-repeat;
   transition: background-size .3s;
