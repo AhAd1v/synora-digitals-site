@@ -42,8 +42,8 @@ def plain(s):
 
 STEPS = [
     ("A free consultation", "A call about where your week goes and what eats the most time."),
-    ("A fixed proposal", "Scope, price and timeline in writing, before we build anything."),
-    ("Built, then live", "Tested on your real cases, handed over with documentation, then monitored."),
+    ("A clear proposal", "Scope, price and timeline in writing, before we build anything."),
+    ("Built, then live", "Tested on your real cases and handed over with documentation, with ongoing support if you want it."),
 ]
 
 PAGES = [
@@ -57,7 +57,7 @@ PAGES = [
     what_h="What it takes off your plate",
     what=[
       ("Lead intake", "Form fills, emails and calls land in your CRM with the right owner, tags and next step. No copy and paste."),
-      ("Follow-ups", "Quotes, proposals and unanswered messages get a timely nudge in your voice, until someone replies."),
+      ("Follow-ups", "Quotes, proposals and unanswered messages get a timely nudge in your voice, on a schedule you set."),
       ("Admin and paperwork", "Invoices, intake forms, onboarding emails and document filing happen the moment the trigger does."),
       ("Reporting", "The numbers you check every Monday arrive on their own, in one place."),
       ("AI where it pays", "Reading documents, sorting messages and drafting replies, with a person approving anything that matters."),
@@ -66,10 +66,10 @@ PAGES = [
     faq=[
       ("What is AI workflow automation?", "Software that moves work between your tools and makes simple decisions along the way, so a task that took a person ten clicks happens on its own. The AI reads, sorts and drafts; the automation moves, updates and files."),
       ("Do I have to replace my software?", "Not unless it's necessary. We build on the tools you already use wherever they allow it. Some don't give automation the access it needs; if yours is one of them, we explain why and what the options cost before anything changes."),
-      ("How long does setup take?", "We start with one small, high-value workflow, so something useful is running within weeks, not months. More workflows follow once the first one has proven itself."),
+      ("How long does setup take?", "It depends on the workflow and how well your tools connect. We start with one small, high-value piece so you see results early, and your proposal gives a realistic timeline before any work begins."),
       ("Do I need technical skills?", "No. We build, test and document everything, and you approve each step in plain language. Day to day, it just runs."),
-      ("What if something breaks?", "Defects in what we built are fixed at no charge, and we monitor and maintain what we build, so you reach a person who knows your setup."),
-      ("How much does it cost?", "Every project has a fixed price in a written proposal, agreed before we start. The [consultation](/consult) is free."),
+      ("What if something breaks?", "Defects in our work are fixed at no charge within the period set out in your proposal. After that, ongoing monitoring and maintenance is available, and you reach a person who knows your setup."),
+      ("How much does it cost?", "It depends on the scope. Every project is priced in a written proposal you approve before we start, so there are no surprises. The [consultation](/consult) is free."),
     ],
   ),
   dict(
@@ -81,8 +81,8 @@ PAGES = [
     lead="An AI receptionist that picks up when you can't. It answers questions, books appointments and passes the calls that need you to a person.",
     what_h="What it does on every call",
     what=[
-      ("Answers on the first ring", "Day, night and weekends, in a natural voice, with your business name and your answers."),
-      ("Books appointments", "Checks your real availability and books, moves or cancels appointments without double-booking."),
+      ("Picks up straight away", "Day, night and weekends, in a natural voice, with your business name and your answers."),
+      ("Books appointments", "Where your calendar connects, it checks real availability and books, moves or cancels appointments."),
       ("Answers the usual questions", "Hours, services, price ranges, what to bring. You decide exactly what it says."),
       ("Hands off to a person", "Urgent calls, unhappy callers and anything it isn't sure about are transferred, or you get a summary right away."),
       ("Writes it all down", "Every call lands in your CRM or inbox with a short summary, so nothing depends on memory."),
@@ -91,10 +91,10 @@ PAGES = [
     faq=[
       ("What is an AI receptionist?", "A voice assistant that answers your business line, talks with callers in plain language and takes action: booking an appointment, answering a question or transferring the call."),
       ("Will callers know it's AI?", "We recommend it says so up front, in a friendly line you approve. Callers can ask for a person at any time."),
-      ("Can it use my current phone number?", "Yes. Calls are forwarded from your existing number, all the time, after hours, or only when nobody picks up. You choose."),
+      ("Can it use my current phone number?", "Usually, yes. Most phone providers support call forwarding, so callers keep dialing the number they know: all the time, after hours or only when nobody picks up. We confirm it for your provider in the consultation."),
       ("Does it work with my calendar?", "In most cases, yes. It books into the calendar or booking system you already use and only offers times that are actually free. If yours can't connect, we'll say so in the consultation."),
       ("What happens with urgent calls?", "You set the rules: what counts as urgent, who gets it and when. Those calls go straight to a person."),
-      ("How is it different from an answering service?", "It picks up instantly, never puts anyone on hold and writes every call into your systems. For conversations that need a human, it still hands off. Pair it with [missed call text back](/missed-call-text-back) to catch anything that slips through."),
+      ("How is it different from an answering service?", "It picks up straight away and can write every call into your systems. For conversations that need a human, it still hands off. Pair it with [missed call text back](/missed-call-text-back) to catch anything that slips through."),
     ],
   ),
   dict(
@@ -102,11 +102,11 @@ PAGES = [
     title="Missed Call Text Back, Set Up for You | Synora Digitals",
     desc="Missed call text back for busy service businesses: every missed call gets an instant text, so the lead stays with you instead of calling the next business.",
     service="Missed call text back",
-    h1=("Missed a call?", "They get a text in seconds."),
+    h1=("Missed a call?", "They get a text right away."),
     lead="When you can't pick up, the caller gets a friendly text straight away, and the conversation carries on by text until you're free.",
     what_h="What happens after a missed call",
     what=[
-      ("An instant reply", "A text goes out within seconds of the missed call, so the caller knows they've been heard."),
+      ("A quick reply", "A text goes out right after the missed call, so the caller knows they've been heard."),
       ("The lead stays yours", "The caller replies with what they need, and it's waiting for you instead of a voicemail nobody checks."),
       ("A head start", "Optionally it asks the next question or sends your booking link, so the job is half set up when you call back."),
       ("Everything logged", "Every missed call and text thread lands in your CRM or inbox, tagged and ready."),
@@ -119,20 +119,20 @@ PAGES = [
       ("Is texting callers allowed?", "We set it up to follow the messaging rules that apply to your business: texts only to people who called you, clear opt-out wording and no marketing blasts."),
       ("What should the text say?", "Short and human: who you are, that you'll call back, and one question or a booking link. We draft it with you."),
       ("Can it work with an AI receptionist?", "Yes. Many businesses start with text back and add an [AI receptionist](/ai-receptionist) later, or run both: the receptionist answers, and text back catches anything that slips through."),
-      ("How fast can it be live?", "It's one of the quickest automations we build, often running within days once we have access to your phone setup."),
+      ("How fast can it be live?", "It depends on your phone setup, but it's usually one of the quicker automations to set up. Your proposal gives a realistic timeline."),
     ],
   ),
   dict(
     slug="ai-crm-automation",
-    title="AI CRM Automation: No More Double Entry | Synora Digitals",
+    title="AI CRM Automation for Small Businesses | Synora Digitals",
     desc="CRM automation that keeps your pipeline up to date on its own: new leads, follow-ups, deal stages and reports, connected to your other tools.",
     service="AI CRM automation",
     h1=("A CRM that updates itself.", "Finally."),
-    lead="We connect your CRM to your forms, inbox, calendar and invoicing, so records stay complete without anyone typing the same thing twice.",
+    lead="We connect your CRM to your forms, inbox, calendar and invoicing wherever they allow it, so records stay complete with far less typing the same thing twice.",
     what_h="What runs on its own",
     what=[
       ("New leads, in automatically", "From forms, email, calls and ads, with duplicates merged and the right owner assigned."),
-      ("Follow-ups on schedule", "Tasks and reminder emails trigger from deal stages, so no lead goes cold by accident."),
+      ("Follow-ups on schedule", "Tasks and reminder emails trigger from deal stages, so leads are far less likely to go cold."),
       ("Stages that move themselves", "A booked call, a sent quote or a paid invoice updates the deal without a manual click."),
       ("AI notes and summaries", "Calls and email threads summarized onto the record, with the next steps pulled out."),
       ("Reports without spreadsheets", "Pipeline, win rate and response times, ready every week."),
@@ -150,7 +150,7 @@ PAGES = [
   dict(
     slug="appointment-reminders",
     title="Automated Appointment Reminders | Synora Digitals",
-    desc="Automated appointment reminders by text and email: confirmations, reminders and easy rescheduling that cut no-shows, connected to your calendar.",
+    desc="Automated appointment reminders by text and email: confirmations, reminders and easy rescheduling that help reduce no-shows, connected to your calendar.",
     service="Automated appointment reminders",
     h1=("Fewer no-shows.", "No reminder calls."),
     lead="Confirmations, reminders and rescheduling by text and email, sent automatically from your calendar or booking system.",
@@ -158,7 +158,7 @@ PAGES = [
     what=[
       ("An instant confirmation", "The moment a booking is made, the client gets the details."),
       ("Reminders on your timing", "Sent when you choose, such as the day before and an hour before."),
-      ("One-tap replies", "Clients confirm, cancel or reschedule by replying, and your calendar updates."),
+      ("Easy replies", "Where your booking system allows it, clients confirm, cancel or reschedule by replying, and your calendar updates."),
       ("Gaps filled", "A cancellation can trigger a message to your waitlist, so the slot doesn't sit empty."),
       ("A follow-up after", "A thank-you, a review request or a nudge to rebook once the visit is done."),
     ],
@@ -167,7 +167,7 @@ PAGES = [
       ("What is appointment reminder software?", "A system that sends confirmations and reminders automatically, by text or email, based on what's in your calendar. We set it up and connect it for you, instead of handing you another app to learn."),
       ("Text or email?", "Both, if you like. Texts are read fastest; email carries more detail. We set the mix for each type of appointment."),
       ("Will it work with my booking system?", "In most cases, yes. We connect to the calendar or booking tool you already use. If yours can't connect, we'll say so in the consultation."),
-      ("Can clients reschedule themselves?", "Yes. A reply or a link lets them pick a new time from your real availability, and the old slot opens up."),
+      ("Can clients reschedule themselves?", "Where your booking system allows it, yes. A reply or a link lets them pick a new time from your real availability, and the old slot opens up."),
       ("How many reminders should we send?", "Usually two: one the day before and one shortly before the appointment. We tune it to your no-show pattern."),
       ("Who writes the messages?", "We draft every message with you, in your tone, and nothing is sent until you've approved it."),
     ],
