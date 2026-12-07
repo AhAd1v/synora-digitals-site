@@ -176,6 +176,7 @@ Every `#6666ff`/`var(--phrase)` element is animated (implemented in `shared.css`
 - **No location anywhere.** No country, city, office or "based in" claim on any page, meta tag or doc meant for the public. Synora's main market is now the US (it was Ireland), but the site names no target country, like most agencies. The only trace is the phone code defaulting to +1.
 - **US English** (organize, optimize, color). Privacy wording names no specific law (no GDPR): "we follow the privacy laws that apply to your business".
 - Footers read **© 2026** (founded 2026).
+- **Never call clients "small"** (no "small businesses", "SMB"): say "businesses". Applies to titles, meta, copy and any profile text (user's rule, 7 Dec 2026).
 
 ## Solution pages (SEO, added 7 Dec 2026)
 
@@ -183,7 +184,7 @@ Five keyword pages on the inner-page template, one per US search phrase family f
 
 **Generated, not hand-edited:** `python3 docs/build_solution_pages.py .` (run from the site folder) rebuilds all five from `about.html` (head, sprite, footer) + `index.html` (nav, menu). If you change their copy by hand, keep the same structure. Copy rules are the site's: no location, US English, no claims we can't back (no stats, no named laws, no tool partnerships); the consultation is free.
 
-Also on 7 Dec 2026: the consultation form fires GA4 `generate_lead` (`form_name: consultation`) in `openSuccess()` (only on a successful send; no form contents); the page card carries `role="main"`; nav icons have `width/height=28` (the logo deliberately has none: the mobile mini-logo swap via `content:url()` would be squashed to the long logo's ratio). Every page is `lang="en-US"`; homepage title "AI Automation for Small Businesses | Synora Digitals" and a `details` FAQ (`#faq`, between services and CTA, styles in index's own `<style>`); services title "AI Workflow Automation Services | Synora Digitals" plus "Popular automations" and a `.qa` FAQ before the CTA; FAQPage JSON-LD on both; the homepage Organization JSON-LD no longer lists PK/IE postal addresses (no-location rule). Google tag `GTM-M56BDC69` (carries GA4 `G-W195GDBWR3`) is first in every public page's `<head>`; not on coreadmin.
+Also on 7 Dec 2026: the consultation form fires GA4 `generate_lead` (`form_name: consultation`) in `openSuccess()` (only on a successful send; no form contents); the page card carries `role="main"`; nav icons have `width/height=28` (the logo deliberately has none: the mobile mini-logo swap via `content:url()` would be squashed to the long logo's ratio). Every page is `lang="en-US"`; homepage title "AI Automation for Businesses | Synora Digitals" and a `details` FAQ (`#faq`, between services and CTA, styles in index's own `<style>`); services title "AI Workflow Automation Services | Synora Digitals" plus "Popular automations" and a `.qa` FAQ before the CTA; FAQPage JSON-LD on both; the homepage Organization JSON-LD no longer lists PK/IE postal addresses (no-location rule). Google tag `GTM-M56BDC69` (carries GA4 `G-W195GDBWR3`) is first in every public page's `<head>`; not on coreadmin.
 
 ## Content Pages
 

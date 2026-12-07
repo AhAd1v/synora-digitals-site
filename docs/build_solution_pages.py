@@ -49,7 +49,7 @@ STEPS = [
 PAGES = [
   dict(
     slug="ai-workflow-automation",
-    title="AI Workflow Automation for Small Businesses | Synora Digitals",
+    title="AI Workflow Automation for Businesses | Synora Digitals",
     desc="Done-for-you AI workflow automation. We connect your email, CRM, calendar and invoicing so routine work runs on its own. Book a free consultation.",
     service="AI workflow automation",
     h1=("AI workflow automation,", "built and run for you."),
@@ -74,7 +74,7 @@ PAGES = [
   ),
   dict(
     slug="ai-receptionist",
-    title="AI Receptionist for Small Businesses | Synora Digitals",
+    title="AI Receptionist for Businesses | Synora Digitals",
     desc="An AI receptionist that answers every call, books appointments, answers common questions and passes urgent calls to a person. Set up and managed for you.",
     service="AI receptionist",
     h1=("Every call answered.", "Even the ones you'd miss."),
@@ -124,7 +124,7 @@ PAGES = [
   ),
   dict(
     slug="ai-crm-automation",
-    title="AI CRM Automation for Small Businesses | Synora Digitals",
+    title="AI CRM Automation for Businesses | Synora Digitals",
     desc="CRM automation that keeps your pipeline up to date on its own: new leads, follow-ups, deal stages and reports, connected to your other tools.",
     service="AI CRM automation",
     h1=("A CRM that updates itself.", "Finally."),
